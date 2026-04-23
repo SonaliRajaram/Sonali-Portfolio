@@ -155,12 +155,6 @@ npx serve .
 php -S localhost:8000
 ```
 
-### Browser Compatibility
-- ✅ Chrome 90+
-- ✅ Firefox 88+
-- ✅ Safari 14+
-- ✅ Edge 90+
-
 ## Responsive Design
 - **Desktop**: Full feature set with side-by-side layout
 - **Tablet**: Optimized spacing and touch controls
@@ -191,8 +185,3 @@ This project is open source and available under the [MIT License](LICENSE).
 - **Portfolio**: [sonali-rajaram.github.io](https://sonali-rajaram.github.io)
 
 ---
-
-<div align="center">
-  <p><strong>Built with ❤️ and lots of ☕</strong></p>
-  <p><em>Last updated: April 2025</em></p>
-</div>
